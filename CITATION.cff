@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "California's Breakthrough Fire Era: Reproduction Package"
+message: "If you use this code, derived dataset, or figures, please cite this repository."
+type: software
+authors:
+  - family-names: Fournier
+    given-names: Eric D.
+    affiliation: "California Center for Sustainable Communities, UCLA"
+version: 1.0.0
+date-released: "2026-12-17"
+license: MIT
+keywords:
+  - wildfire
+  - California
+  - population density
+  - CAL FIRE
+  - FRAP
+  - DINS
+  - reproducible research

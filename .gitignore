@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Generated outputs (reproduced on demand by the CLI)
+outputs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

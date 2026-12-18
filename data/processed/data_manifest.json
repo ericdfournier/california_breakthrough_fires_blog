@@ -1,0 +1,49 @@
+{
+  "snapshot_created_utc": "2026-12-17T17:10:59.897960+00:00",
+  "source_manifests": {
+    "calfire_frap": {
+      "title": "California Fire Perimeters (all)",
+      "metadata_modified": "2026-11-27T10:47:09.078390",
+      "gpkg_url": "https://gis.data.cnra.ca.gov/api/download/v1/items/c3c10388e3b24cec8a954ba10458039d/geoPackage?layers=0",
+      "downloaded_at": "2026-12-02T18:21:54.452851+00:00",
+      "file_size_bytes": 147591168,
+      "sha256": "eaf5189f79cf6be5c814968ef1de43a1bc9be47ab233d874348854dcc896dd40"
+    },
+    "calfire_dins": {
+      "title": "CAL FIRE Damage Inspection (DINS) Data",
+      "metadata_modified": "2026-11-26T10:47:22.951199",
+      "gpkg_url": "https://gis.data.cnra.ca.gov/api/download/v1/items/994d3dc4569640caadbbc3198d5a3da1/geoPackage?layers=0",
+      "featureserver_url": "https://services1.arcgis.com/jUJYIo9tSA7EHvfZ/arcgis/rest/services/POSTFIRE_MASTER_DATA_SHARE/FeatureServer/0",
+      "download_method": "arcgis_rest_api",
+      "downloaded_at": "2026-12-10T16:39:54.615494+00:00",
+      "file_size_bytes": 68915200,
+      "sha256": "b885ea556a4e2afc2b1d2c3ba1917413a90d99e2cda7e2ffa47f372507ddb046"
+    }
+  },
+  "dins_archive_totals": {
+    "total_inspected_structures": 132522,
+    "distinct_incident_names": 398,
+    "distinct_incident_nums": 445,
+    "total_destroyed": 70390,
+    "total_damaged": 7127
+  },
+  "files": {
+    "fire_perimeters_meta.parquet": {
+      "bytes": 761126,
+      "sha256": "d64e81495bab8d93b32f46c888a3c97ff02871dc505b39a7039e491c7d5a7483"
+    },
+    "fire2pop.parquet": {
+      "bytes": 782051,
+      "sha256": "4938c16ec997b9d626daa63a8657e7f5d820e23762387ebc6a966be2cd74a9cc"
+    },
+    "unattributed_fires_2020_2025_inferred_causes.csv": {
+      "bytes": 13954,
+      "sha256": "8d284688c869a38ec3a7bf1cded8a9882482b6f847595f90e74996c41fbd1d5f"
+    }
+  },
+  "row_counts": {
+    "fire_perimeters_meta": 23334,
+    "fire2pop": 9636,
+    "unattributed_audit": 35
+  }
+}

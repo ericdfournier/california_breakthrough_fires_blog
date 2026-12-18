@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "california-breakthrough-fires-blog"
+version = "1.0.0"
+description = "Minimal, self-contained reproduction package for 'California's Breakthrough Fire Era'"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Eric D. Fournier"},
+]
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2.0",
+    "pyarrow>=17.0.0",
+    "numpy>=1.26.0",
+    "matplotlib>=3.9.0",
+    "seaborn>=0.13.0",
+    "resvg-py>=0.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.6.0",
+]
+
+[project.scripts]
+breakthrough-fires = "california_breakthrough_fires_blog.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
