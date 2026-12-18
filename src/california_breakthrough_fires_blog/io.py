@@ -29,8 +29,11 @@ def verify_data_integrity(data_dir: Path = DATA_DIR) -> dict[str, Any]:
         fpath = base / fname
         if not fpath.exists():
             raise FileNotFoundError(f"Missing bundled data file: {fpath}")
-        actual_bytes = fpath.stat().st_size
-        actual_sha = hashlib.sha256(fpath.read_bytes()).hexdigest()
+        raw_bytes = fpath.read_bytes()
+        if fpath.suffix.lower() in {".csv", ".json"}:
+            raw_bytes = raw_bytes.replace(b"\r\n", b"\n")
+        actual_bytes = len(raw_bytes)
+        actual_sha = hashlib.sha256(raw_bytes).hexdigest()
         if actual_sha != meta["sha256"]:
             raise ValueError(
                 f"SHA-256 mismatch for {fname}: expected {meta['sha256']}, got {actual_sha}"
